@@ -1,4 +1,5 @@
 import generate from "./generate.js";
+import axios from "axios";
 
 class WebhookClient {
   constructor(name, config) {
